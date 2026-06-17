@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="construction b2b sales project cover">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#151719"/>
+      <stop offset=".48" stop-color="#091012"/>
+      <stop offset="1" stop-color="#040505"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <path d="M0 500h1200v260H0z" fill="#0b0f10"/>
+  <g opacity=".42">
+    <path d="M100 500V262h72v238M240 500V188h86v312M402 500V290h72v210M528 500V220h108v280M730 500V148h92v352M910 500V260h130v240" fill="#11191b" stroke="#6f7c83"/>
+    <path d="M730 148l-58 92M822 148l56 96" stroke="#d7a65c" stroke-width="4" opacity=".58"/>
+  </g>
+  <g transform="translate(138 458)">
+    <path d="M0 116h660l190-116H180z" fill="#13191b" stroke="#74f0df" stroke-opacity=".22"/>
+    <path d="M154 44h482M96 78h476M226 14h480" stroke="#9ea9a7" stroke-opacity=".34" stroke-width="4"/>
+    <path d="M232 94l92-52 102 40 124-62" fill="none" stroke="#74f0df" stroke-width="6" filter="url(#glow)"/>
+  </g>
+  <g transform="translate(784 342)">
+    <rect width="252" height="146" fill="#0f1516" stroke="#d7a65c" stroke-opacity=".36"/>
+    <path d="M34 104l42-40 38 28 54-62 50 74" fill="none" stroke="#d7a65c" stroke-width="5" filter="url(#glow)"/>
+  </g>
+</svg>

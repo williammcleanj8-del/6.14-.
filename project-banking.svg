@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="banking client service project cover">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0e1714"/>
+      <stop offset="0.58" stop-color="#08100f"/>
+      <stop offset="1" stop-color="#040606"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0" stop-color="#d7a65c"/>
+      <stop offset="1" stop-color="#74f0df"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <g opacity=".13" stroke="#d6eeee">
+    <path d="M0 170h1200M0 310h1200M0 450h1200M0 590h1200"/>
+    <path d="M160 0v760M320 0v760M480 0v760M640 0v760M800 0v760M960 0v760"/>
+  </g>
+  <g transform="translate(134 160)">
+    <rect width="426" height="270" fill="#101819" stroke="#74f0df" stroke-opacity=".24"/>
+    <rect x="48" y="48" width="330" height="58" fill="#192523"/>
+    <rect x="48" y="136" width="160" height="84" fill="#0c1112" stroke="#d7a65c" stroke-opacity=".36"/>
+    <path d="M238 154h110M238 188h78" stroke="#9ea9a7" stroke-width="5" stroke-opacity=".48"/>
+  </g>
+  <g transform="translate(620 224)" filter="url(#glow)">
+    <path d="M0 160c72-108 143-162 212-160 98 4 130 122 224 128" fill="none" stroke="url(#gold)" stroke-width="7"/>
+    <circle cx="0" cy="160" r="10" fill="#d7a65c"/>
+    <circle cx="212" cy="0" r="10" fill="#74f0df"/>
+    <circle cx="436" cy="128" r="10" fill="#d7a65c"/>
+  </g>
+  <rect x="742" y="450" width="270" height="96" fill="#0f1717" stroke="#d6eeee" stroke-opacity=".18"/>
+  <path d="M784 484h178M784 520h126" stroke="#d6eeee" stroke-opacity=".52" stroke-width="5"/>
+</svg>

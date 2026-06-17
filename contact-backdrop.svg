@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="abstract contact background">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#081113"/>
+      <stop offset="1" stop-color="#050708"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g opacity=".22" stroke="#d6eeee">
+    <path d="M0 260h1920M0 540h1920M0 820h1920"/>
+    <path d="M260 0v1080M540 0v1080M820 0v1080M1100 0v1080M1380 0v1080M1660 0v1080"/>
+  </g>
+  <g filter="url(#glow)" fill="none">
+    <path d="M180 820c300-220 546-290 738-210 154 64 188 208 360 212 156 4 260-112 462-168" stroke="#74f0df" stroke-width="5" opacity=".48"/>
+    <path d="M280 730c188-88 340-108 456-60 124 52 190 148 326 130 116-16 176-104 284-116" stroke="#d7a65c" stroke-width="4" opacity=".4"/>
+  </g>
+  <rect x="1260" y="230" width="360" height="210" fill="#0d1416" stroke="#74f0df" stroke-opacity=".24"/>
+  <path d="M1304 298h214M1304 350h268M1304 402h160" stroke="#d6eeee" stroke-opacity=".42" stroke-width="5"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="hardware testing project cover">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#121a1d"/>
+      <stop offset="1" stop-color="#040607"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <path d="M0 520c166-80 282-101 430-66 164 39 268 130 439 91 130-30 174-112 291-133v348H0Z" fill="#0b1113"/>
+  <g transform="translate(118 178)">
+    <rect width="486" height="330" fill="#10191c" stroke="#74f0df" stroke-opacity=".22"/>
+    <g stroke="#65757a" stroke-width="3" opacity=".7">
+      <path d="M50 56h386M50 112h386M50 168h386M50 224h386M50 280h386"/>
+      <path d="M92 30v272M164 30v272M236 30v272M308 30v272M380 30v272"/>
+    </g>
+    <g fill="#74f0df" filter="url(#glow)">
+      <circle cx="92" cy="112" r="8"/><circle cx="236" cy="224" r="8"/><circle cx="380" cy="56" r="8"/>
+    </g>
+    <path d="M92 112h144v112h144V56" fill="none" stroke="#74f0df" stroke-width="5" filter="url(#glow)"/>
+  </g>
+  <g transform="translate(650 246)" opacity=".92">
+    <rect x="0" y="0" width="360" height="216" fill="#0b1012" stroke="#d7a65c" stroke-opacity=".34"/>
+    <path d="M34 164c38-90 82-134 132-132 54 3 62 111 112 113 28 1 50-30 70-92" fill="none" stroke="#d7a65c" stroke-width="6"/>
+    <path d="M34 58h64M34 94h112M34 130h76" stroke="#9ea9a7" stroke-width="4" stroke-opacity=".5"/>
+  </g>
+  <path d="M84 650h986" stroke="#74f0df" stroke-opacity=".38"/>
+</svg>

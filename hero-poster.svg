@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="dark technology abstract city grid">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#050708"/>
+      <stop offset="0.45" stop-color="#0d171a"/>
+      <stop offset="1" stop-color="#020303"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" x2="1">
+      <stop offset="0" stop-color="#74f0df" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#74f0df" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#74f0df" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g opacity="0.18">
+    <path d="M0 770h1920M0 660h1920M0 550h1920M0 440h1920M0 330h1920M0 220h1920" stroke="#d6eeee"/>
+    <path d="M180 0v1080M360 0v1080M540 0v1080M720 0v1080M900 0v1080M1080 0v1080M1260 0v1080M1440 0v1080M1620 0v1080" stroke="#d6eeee"/>
+  </g>
+  <g filter="url(#glow)" opacity="0.62">
+    <path d="M166 826c234-74 381-183 579-142 131 28 190 111 348 98 167-14 277-123 455-116 84 4 145 31 210 70" fill="none" stroke="#74f0df" stroke-width="3"/>
+    <path d="M188 716c158-38 267-47 405-14 160 38 248 125 424 101 146-20 210-101 341-105 88-3 162 29 234 72" fill="none" stroke="#d7a65c" stroke-width="2" opacity="0.5"/>
+    <path d="M254 902h1220" stroke="url(#scan)" stroke-width="5"/>
+  </g>
+  <g opacity="0.58">
+    <rect x="1210" y="250" width="360" height="202" fill="#0f191b" stroke="#74f0df" stroke-opacity="0.32"/>
+    <path d="M1240 398h275M1240 358h210M1240 318h298" stroke="#9ea9a7" stroke-opacity="0.5"/>
+    <rect x="270" y="210" width="478" height="306" fill="#0b1113" stroke="#d6eeee" stroke-opacity="0.16"/>
+    <path d="M314 466l92-118 78 66 96-148 112 190" fill="none" stroke="#74f0df" stroke-width="4" stroke-opacity="0.56"/>
+  </g>
+</svg>

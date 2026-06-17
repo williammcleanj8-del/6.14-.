@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1180" role="img" aria-label="anonymous professional portrait illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#11191c"/>
+      <stop offset="0.55" stop-color="#050708"/>
+      <stop offset="1" stop-color="#101613"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d0a17c"/>
+      <stop offset="1" stop-color="#805640"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#273238"/>
+      <stop offset="1" stop-color="#080b0d"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <style>
+      .head-bob { transform-origin: 480px 520px; }
+      .expr { opacity: 0; animation: expressionCycle 7.2s steps(1, end) infinite; }
+      .expr-calm { animation-delay: 0s; }
+      .expr-focus { animation-delay: 2.4s; }
+      .expr-happy { animation-delay: 4.8s; }
+      .blink-line { animation: blinkPulse 2.4s ease-in-out infinite; transform-origin: center; }
+      @keyframes expressionCycle {
+        0%, 32% { opacity: 1; }
+        33%, 100% { opacity: 0; }
+      }
+      @keyframes headBob {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      @keyframes blinkPulse {
+        0%, 82%, 100% { transform: scaleY(1); }
+        88%, 94% { transform: scaleY(0.2); }
+      }
+    </style>
+  </defs>
+  <rect width="900" height="1180" fill="url(#bg)"/>
+  <g opacity="0.32" stroke="#74f0df">
+    <path d="M112 168h690M112 302h690M112 436h690M112 570h690M112 704h690M112 838h690M112 972h690"/>
+    <path d="M178 92v970M344 92v970M510 92v970M676 92v970"/>
+  </g>
+  <circle cx="694" cy="314" r="160" fill="#74f0df" opacity="0.16" filter="url(#blur)"/>
+  <circle cx="236" cy="845" r="190" fill="#d7a65c" opacity="0.1" filter="url(#blur)"/>
+  <g class="head-bob" transform="translate(0 48)">
+    <animateTransform attributeName="transform" type="translate" values="0 48;0 38;0 48" dur="4.8s" repeatCount="indefinite"/>
+    <path d="M175 1098c26-210 82-342 169-397 62-39 159-47 212-5 102 81 155 221 179 402H175Z" fill="url(#suit)"/>
+    <path d="M319 728c36 52 84 78 143 77 62-1 110-31 143-84l18 135c-34 63-91 96-172 98-79 2-135-29-168-91l36-135Z" fill="#8a6048"/>
+    <path d="M241 1010l94-286 128 142 133-142 95 286H241Z" fill="#12191d"/>
+    <path d="M348 784l114 112 108-112 38 152-146 104-153-104 39-152Z" fill="#eef5f1" opacity="0.88"/>
+    <path d="M288 391c8-129 82-220 197-220 118 0 190 92 194 223l-18 146c-22 120-87 188-183 188-101 0-167-67-190-188l-15-86 15-63Z" fill="url(#face)"/>
+    <path d="M282 408c6-153 88-245 213-245 102 0 188 67 216 172-66 8-121-6-166-42-75 60-163 86-263 78v37Z" fill="#16110e"/>
+    <path d="M278 447c-39 1-60 27-50 80 9 46 37 74 75 77l-25-157Z" fill="#855a42"/>
+    <path d="M674 447c39 1 60 27 50 80-9 46-37 74-75 77l25-157Z" fill="#855a42"/>
+    <path d="M486 512l-18 78 55-4" fill="none" stroke="#6a4535" stroke-width="9" stroke-linecap="round"/>
+    <g class="expr expr-calm">
+      <path class="blink-line" d="M392 478c30-14 59-14 88 0M520 478c30-14 59-14 88 0" stroke="#1d1917" stroke-width="10" stroke-linecap="round"/>
+      <path d="M405 622c43 30 91 31 144 2" fill="none" stroke="#4a2e27" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <g class="expr expr-focus">
+      <path d="M382 464c34-20 70-18 105 4M512 468c36-22 74-23 114-3" stroke="#1d1917" stroke-width="11" stroke-linecap="round"/>
+      <path d="M412 626c42 10 86 10 132-2" fill="none" stroke="#4a2e27" stroke-width="9" stroke-linecap="round"/>
+      <path d="M366 438c46-26 91-30 136-12M506 428c46-18 91-14 136 10" stroke="#16110e" stroke-width="8" stroke-linecap="round" opacity="0.72"/>
+    </g>
+    <g class="expr expr-happy">
+      <path d="M392 486c34 26 66 26 98 0M516 486c35 26 68 26 100 0" fill="none" stroke="#1d1917" stroke-width="10" stroke-linecap="round"/>
+      <path d="M396 604c44 58 112 61 166 3" fill="none" stroke="#4a2e27" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="360" cy="562" r="20" fill="#d08a75" opacity="0.26"/>
+      <circle cx="626" cy="562" r="20" fill="#d08a75" opacity="0.22"/>
+    </g>
+  </g>
+  <g opacity="0.8">
+    <rect x="66" y="76" width="146" height="42" fill="#74f0df" opacity="0.18" stroke="#74f0df" stroke-opacity="0.34"/>
+    <rect x="690" y="1006" width="126" height="42" fill="#d7a65c" opacity="0.16" stroke="#d7a65c" stroke-opacity="0.32"/>
+  </g>
+</svg>
